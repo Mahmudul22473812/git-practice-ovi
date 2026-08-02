@@ -1,6 +1,14 @@
-## Learning Git
--- Name: Mahmudul Hasan Ovi
+# Learning Git
 
--- The project is about learning git. 
+## Author
+**Mahmudul Hasan Ovi**
 
--- Added some features (addition, subtraction) for the calculator.
+## Project Description
+This project is created for learning and practicing Git and GitHub workflows.
+
+## Features
+The calculator currently supports:
+
+- Addition
+- Subtraction
+
