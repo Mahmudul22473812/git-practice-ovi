@@ -12,4 +12,5 @@ The calculator currently supports:
 - Addition
 - Subtraction
 - multiplication
+- divison
 
