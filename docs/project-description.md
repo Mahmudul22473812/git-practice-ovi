@@ -15,6 +15,11 @@ The calculator currently supports:
 - multiplication
 - divison
 
+<<<<<<< HEAD
 ## Unique Features
 - power
 - remainder
+=======
+## Another feature
+- handle invalid user input
+>>>>>>> error-handling

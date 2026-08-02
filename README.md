@@ -14,3 +14,6 @@ The calculator currently supports:
 - multiplication
 - divison
 
+## Another feature
+- handle invalid user input
+
