@@ -14,3 +14,7 @@ The calculator currently supports:
 - Subtraction
 - multiplication
 - divison
+
+## Unique Features
+- power
+- remainder
