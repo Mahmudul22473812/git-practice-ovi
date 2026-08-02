@@ -14,6 +14,9 @@ The calculator currently supports:
 - multiplication
 - divison
 
-## Another feature
-- handle invalid user input
+## Unique Features
+- power
+- remainder
 
+## Error handler
+- handle invalid user input for division
